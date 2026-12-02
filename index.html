@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunar Escape 2045 | Future of Travel</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1c;
+    color: #f5f3ee;
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #0c1325;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, rgba(5,10,25,.95), rgba(5,10,25,.2)),
+    url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1600")
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #c7a9ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.purple {
+    color: #c9adff;
+}
+
+p {
+    color: #c2c9d8;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #b99af5;
+    color: #11152a;
+    padding: 14px 22px;
+    margin-top: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h2 {
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #151d32;
+    border: 1px solid #303b54;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.dark-section {
+    background: #111a30;
+}
+
+.price {
+    font-size: 27px;
+    font-weight: bold;
+    color: #d1b9ff;
+    margin-top: 15px;
+}
+
+.highlight {
+    border: 2px solid #b99af5;
+}
+
+.cta {
+    text-align: center;
+    background: #1a1935;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0c1325;
+    color: #aeb5c6;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">✦ LUNAR ESCAPE</div>
+    <div>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#packages">PACKAGES</a>
+        <a href="#reserve">RESERVE</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">THE FUTURE OF TRAVEL · EST. 2045</div>
+
+        <h1>
+            YOUR NEXT<br>
+            VACATION IS<br>
+            <span class="purple">OUT OF THIS WORLD.</span>
+        </h1>
+
+        <p>
+            Leave Earth behind. Discover a new kind of luxury
+            at the world's first extraordinary lunar resort.
+        </p>
+
+        <a href="#packages" class="btn">EXPLORE PACKAGES ↗</a>
+    </div>
+</header>
+
+<section id="experience">
+    <div class="eyebrow">NOT JUST A VACATION</div>
+    <h2>Experience Life Beyond Earth.</h2>
+
+    <p>
+        Imagine waking up to the Earth rising above the lunar
+        horizon. At Lunar Escape, tomorrow's technology makes
+        the impossible your next travel destination.
+    </p>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=700">
+            <div class="card-content">
+                <h3>Earthview Suites</h3>
+                <p>Sleep beneath panoramic windows overlooking our home planet.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=700">
+            <div class="card-content">
+                <h3>Lunar Adventures</h3>
+                <p>Explore the lunar surface with guided low-gravity excursions.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=700">
+            <div class="card-content">
+                <h3>Zero-G Dining</h3>
+                <p>Enjoy an unforgettable dining experience under the stars.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="dark-section">
+    <div class="eyebrow">A NEW PERSPECTIVE</div>
+    <h2>One Small Step for You.<br>One Unforgettable Trip.</h2>
+
+    <p>
+        Watch the sunrise over the Moon, walk where few have
+        walked, and see Earth from a perspective most people
+        only dream about.
+    </p>
+
+    <img
+    src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200"
+    alt="Deep space and stars"
+    style="width:100%;max-height:350px;object-fit:cover;border-radius:10px;margin-top:20px;">
+</section>
+
+<section id="packages">
+    <div class="eyebrow">CHOOSE YOUR JOURNEY</div>
+    <h2>Your Lunar Getaway Awaits.</h2>
+
+    <div class="cards">
+
+        <div class="card card-content">
+            <h3>THE ORBITER</h3>
+            <p>3 nights · Earthview suite · Guided lunar tour</p>
+            <div class="price">$25,000</div>
+        </div>
+
+        <div class="card card-content highlight">
+            <h3>THE EXPLORER</h3>
+            <p>7 nights · Luxury suite · Two moonwalks · Zero-G dining</p>
+            <div class="price">$45,000</div>
+        </div>
+
+        <div class="card card-content">
+            <h3>THE PIONEER</h3>
+            <p>10 nights · Premium suite · Private lunar expedition</p>
+            <div class="price">$75,000</div>
+        </div>
+
+    </div>
+
+    <p style="font-size:12px;">
+        All packages and prices are fictional future concepts.
+    </p>
+</section>
+
+<section class="cta" id="reserve">
+    <div class="eyebrow">THE YEAR IS 2045. THE DESTINATION IS THE MOON.</div>
+
+    <h2>Ready to Leave Ordinary Behind?</h2>
+
+    <p>
+        Make history. Make memories. Make the Moon your next destination.
+    </p>
+
+    <a href="mailto:hello@lunarescape.example?subject=Lunar%20Escape%20Inquiry"
+       class="btn">
+       REQUEST A FUTURE RESERVATION ↗
+    </a>
+</section>
+
+<footer>
+    ✦ LUNAR ESCAPE 2045 · THE FUTURE OF TRAVEL
+    <br>
+    BEYOND EXPECTATIONS. BEYOND EARTH.
+    <br><br>
+    Educational concept website. All services and prices are fictional.
+</footer>
+
+</body>
+</html>
